@@ -1,7 +1,7 @@
 ---
 id: news-20261103-UKRI-MRC-project
 ---
-# Elucidating and Mitigating the Aberrant Homeostatic Neural Plasticity Mechanism in Early-Stage Alzheimer’s Disease
+# New Project – Elucidating and Mitigating the Aberrant Homeostatic Neural Plasticity Mechanism in Early-Stage Alzheimer’s Disease
 
 Alzheimer’s disease (AD), the leading cause of dementia, is a growing global health challenge. This project investigates whether neural hyperexcitability and impaired homeostatic plasticity during sleep contribute to cognitive decline in early-stage AD. Through two studies measuring brain activity, neural excitability and cognitive performance, it will explore the underlying mechanisms and test whether non-invasive temporal interference brain stimulation during sleep can restore neural balance. The ultimate goal is to advance understanding of early AD pathology and establish the potential of neuromodulation as a therapeutic strategy to slow or reverse cognitive decline.
 
