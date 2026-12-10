@@ -60,7 +60,7 @@ Dr. Sylvain Reboux (Head of Software) is a Senior Software Engineer with a M.Sc.
 {{< /image-text >}}
 
 {{< image-text title="Sabine Regel" src="pending.jpg" pos="left" ratio="one-third" >}}
-Dr. Sabine Regel (CEO) earned her Ph.D. in Sleep Research from the University of Zurich, Switzerland. After her PostDoc, she transitioned from an active research career to research management, taking on pivotal roles at King’s College London, UK, and ETH Zurich, Switzerland. With a proven track record in contributing to national and international multi-university research programs and other centers of excellence, she excels at driving strategic collaborations in complex, multi-stakeholder environments.
+Dr. Sabine Regel (CEO) earned her Ph.D. in Sleep Research from the University of Zurich, Switzerland. After her PostDoc, she transitioned from an active research career to research management, taking on pivotal roles at King’s College London, UK, and ETH Zurich, Switzerland. With a proven track record in contributing to national and international multi-university research programs and other centers of excellence, she excels at shaping and driving strategic collaborations in complex, multi-stakeholder environments.
 {{< /image-text >}}
 
 {{< image-text title="Bruno Rivara" src="Bruno-R-500px-c.jpg" pos="left" ratio="one-third" >}}
