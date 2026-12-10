@@ -9,4 +9,4 @@ The TI technology used in the project is provided by TI Solutions.
 
 {{< modal-image news-20261103-UKRI-MRC-Project-1600x1320px.jpg >}} {{< /modal-image >}}
 
-Learn more about the project [here] (https://gtr.ukri.org/find-research-and-innovation/project/562744dc-63ab-46b3-97cf-3fc17e888440#/tabOverview).
+Learn more about the project [here](https://gtr.ukri.org/find-research-and-innovation/project/562744dc-63ab-46b3-97cf-3fc17e888440#/tabOverview).
