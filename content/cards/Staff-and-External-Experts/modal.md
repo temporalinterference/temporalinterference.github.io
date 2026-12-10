@@ -8,7 +8,7 @@ Dmytro Baibara (R&D) was born in Ukraine, where he graduated in 2011 with a M.Sc
 {{< /image-text >}}
 
 {{< image-text title="Stefan Beerli" src="stefan-1500px-c.jpg" pos="left" ratio="one-third" >}}
-Dr. Stefan Beerli (Head of Hardware) completed his M.Sc. in Physics and his Ph.D. in Theoretical High Energy Physics from ETH Zurich, Switzerland. He then joined the transceiver company AXSEM (later acquired by OnSemi), where he focused on analog IC design, lab evaluation of transceivers as well as software and firmware development. He joined the IT'IS Foundation and TI Solutions in Zurich, Switzerland, in early 2023 as Senior R&D Engineer and TI Product Head and is responsible for the TI stimulation product line (TIBS-R and accessories) and the support of its users worldwide. 
+Dr. Stefan Beerli (Head of Hardware) completed his M.Sc. in Physics and his Ph.D. in Theoretical High Energy Physics from ETH Zurich, Switzerland. He then joined the transceiver company AXSEM (later acquired by OnSemi), where he focused on analog IC design, lab evaluation of transceivers as well as software and firmware development. He joined TI Solutions in early 2023 as Senior R&D Engineer and TI Product Head and is responsible for the TI stimulation product line (TIBS-R and accessories) and the support of its users worldwide. 
 {{< /image-text >}}
 
 {{< image-text title="Manuel Brönnimann" src="manuel-b-1500px-c.jpg" pos="left" ratio="one-third" >}}
@@ -28,11 +28,15 @@ Dr. Nicolas Chavannes (R&D) is an Electrical Engineer and Head of Software at th
 {{< /image-text >}}
 
 {{< image-text title="Ninad Chitnis" src="ninad-1500px-c.jpg" pos="left" ratio="one-third" >}}
-Ninad Chitnis (R&D) is currently pursuing a Ph.D. at the IT'IS Foundation in Zurich, Switzerland. Originally from Mumbai, India, he moved to Zurich to complete his M.Sc. in Electrical Engineering at ETH Zurich, specializing in radiofrequency engineering. After graduating in mid-2021, he spent about a year working at SPEAG in Zurich, during which he contributed to magnetic resonance imaging compatibility research for TIBS-R.
+Ninad Chitnis (R&D) is currently pursuing a Ph.D. at the IT'IS Foundation in Zurich, Switzerland. Originally from Mumbai, India, he moved to Zurich to complete his M.Sc. in Electrical Engineering at ETH Zurich, Switzerland, specializing in radiofrequency engineering. After graduating in mid-2021, he spent about a year working at SPEAG in Zurich, during which he contributed to magnetic resonance imaging compatibility research for TIBS-R.
+{{< /image-text >}}
+
+{{< image-text title="Reza Farsi" src="Reza-Farsi.jpg" pos="left" ratio="one-third" >}}
+Dr. Reza Farsi (R&D) holds a bachelor’s degree in Electrical Engineering and a Ph.D. in Microelectronics and Microtechnology from EPFL, Switzerland, where his research focused on integrated magnetic resonance sensors. He specializes in radiofrequency and analog integrated circuit design, with experience in R&D projects combining sensor technologies and circuit innovation. Reza joined TI Solutions in mid-2026 as a Senior RF Engineer, where he contributes to cap design and development.
 {{< /image-text >}}
 
 {{< image-text title="Ana Gil Cañete" src="Ana-Gil-Canete-1500px.jpg" pos="left" ratio="one-third" >}}
-Ana Gil Cañete studied Telecommunication Engineering at the European University of Madrid, Spain, before specializing in Regulatory Affairs and Quality Assurance within the medical device industry. With practical experience in regulatory submissions and product approvals, Ana supports medical technology projects in meeting the necessary requirements for market entry – including CE Mark documentation, liaising with regulatory authorities, and ensuring alignment with relevant standards like ISO 13485. Ana joined TI Solutions in Zurich, Switzerland, as Regulatory Engineer mid-April 2025.
+Ana Gil Cañete studied Telecommunication Engineering at the European University of Madrid, Spain, before specializing in Regulatory Affairs and Quality Assurance within the medical device industry. With practical experience in regulatory submissions and product approvals, Ana supports medical technology projects in meeting the necessary requirements for market entry – including CE Mark documentation, liaising with regulatory authorities, and ensuring alignment with relevant standards like ISO 13485. Ana joined TI Solutions as Regulatory Engineer mid-April 2025.
 {{< /image-text >}}
 
 {{< image-text title="Eric Hainfeld" src="eric-1500px-c.jpg" pos="left" ratio="one-third" >}}
@@ -47,10 +51,6 @@ Tibor Kiss (R&D) is an accomplished Embedded Software Engineer with a diverse ba
 Dr. Sven Kühn (R&D) holds a Dipl. Ing. (M.Sc.) in Information and Communication Technology from Chemnitz University of Technology and a Ph.D. from ETH Zurich, Switzerland. Since joining SPEAG in Zurich in 2009, he led key innovations like the TDS sensor platform and ICEy system. Since 2022, he is Director of Hardware R&D, where he oversees hardware research and development efforts to drive innovation. He also manages SPEAG’s ISO17025-accredited calibration laboratory, ensuring top-tier standards in R&D and calibration.
 {{< /image-text >}}
 
-{{< image-text title="Odei Maiz" src="odei-500px-cc.jpg" pos="left" ratio="one-third" >}}
-Odei Maiz (R&D) is a Software Engineer at the IT’IS Foundation in Zurich, Switzerland, where he is involved in developing advanced computational tools, including the state-of-the-art Sim4Life platform, o²S²PARC, and TIP. He holds a B.Sc. in Telecommunications Engineering and has experience in frontend application development, application programming interface generation and inter-process communication, and microservice creation.
-{{< /image-text >}}
-
 {{< image-text title="Livio Ponato" src="livio-1500px-c.jpg" pos="left" ratio="one-third" >}}
 Livio Ponato (R&D) began his career with an apprenticeship as a Multimedia Electronics Technician. In 2012, after 11 months as an Electronics Technician at Bruker Biospin, he started at the Höhere Fachschule Uster, Switzerland, to study electronics. He joined SPEAG in Zurich in 2013 where he worked until 2017 before leaving to gain additional experience. During this time, he also completed his post-graduate studies as Business Engineer NDS HF. In early 2019, Livio returned to SPEAG as an Electrical Engineer.
 {{< /image-text >}}
@@ -60,7 +60,7 @@ Dr. Sylvain Reboux (Head of Software) is a Senior Software Engineer with a M.Sc.
 {{< /image-text >}}
 
 {{< image-text title="Sabine Regel" src="pending.jpg" pos="left" ratio="one-third" >}}
-Dr. Sabine Regel (CEO) earned her Ph.D. in Sleep Research from the University of Zurich, Switzerland. After her PostDoc, she transitioned from an active research career to research management, taking on pivotal roles at King’s College London, UK, and the ETH Zurich. With a proven track record in contributing to national and international multi-university research programs and other centers of excellence, she excels at driving strategic collaborations in complex, multi-stakeholder environments.
+Dr. Sabine Regel (CEO) earned her Ph.D. in Sleep Research from the University of Zurich, Switzerland. After her PostDoc, she transitioned from an active research career to research management, taking on pivotal roles at King’s College London, UK, and ETH Zurich, Switzerland. With a proven track record in contributing to national and international multi-university research programs and other centers of excellence, she excels at shaping and driving strategic collaborations in complex, multi-stakeholder environments.
 {{< /image-text >}}
 
 {{< image-text title="Bruno Rivara" src="Bruno-R-500px-c.jpg" pos="left" ratio="one-third" >}}
@@ -76,7 +76,7 @@ Melanie Steiner (R&D) is a Software Engineer and Artificial Intelligence/Machine
 {{< /image-text >}}
 
 {{< image-text title="Sajeethan Thuraisamy" src="saji-1500px-c.jpg" pos="left" ratio="one-third" >}}
-Sajeethan Thuraisamy (R&D) began his career at SPEAG in Zurich, Switzerland, as a Polymechanic and Mechanical Engineer in early 2014 and has been working for TI Solutions in Zurich since 2022. He completed an apprenticeship in mechanics with a specialization in Computer Numerical Control Machining in 2011. At both SPEAG and TI Solutions, he is responsible for designing and manufacturing mechanical components, as well as developing the mechanics of new products.
+Sajeethan Thuraisamy (R&D) began his career at SPEAG in Zurich, Switzerland, as a Polymechanic and Mechanical Engineer in early 2014 and has been working for TI Solutions since 2022. He completed an apprenticeship in mechanics with a specialization in Computer Numerical Control Machining in 2011. At both SPEAG and TI Solutions, he is responsible for designing and manufacturing mechanical components, as well as developing the mechanics of new products.
 {{< /image-text >}}
 
 # External Experts

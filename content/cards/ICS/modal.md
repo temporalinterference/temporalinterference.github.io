@@ -2,12 +2,15 @@
 id: ICS
 ---
 # ICS
-{{< modal-image TI-Solutions-ICS.jpg >}}
+{{< modal-image TI-Solutions-ICS-202610.jpg >}}
 {{< /modal-image >}}
 
 ## Intelligent Current Source (ICS)
 
 The core component of the TIBS-R system is the battery-powered, 8-channel programmable high-impedance current source generating precise direct current (DC) and alternating current (AC) from 0 – > 100 kHz. To ensure superior electrical safety, the ICS is solely optically connected to the external world. The PC via optical Ethernet and other peripherals, including external trigger circuits, monitoring ports, and emergency stops, are also optically connected via fibers. 
+
+{{< modal-image TI-Solutions-Intelligent-Current-Source-R-logo.jpg >}}
+{{< /modal-image >}}
 
 ## Signal Generation
 
@@ -25,7 +28,9 @@ An Electrode Connection Box (ECB) is connected to the ICS using a 3 m cable. The
 
 For continuous operation, our wireless power transfer solution (TI-WPT) can be connected between the ICS and ECB.
 
-{{< modal-image TI-Solutions-ICS-angled-view.jpg >}}
+{{< modal-image TI-Solutions-ICS-angled-view-202610.jpg >}}
 {{< /modal-image >}}
 
+**Trademark Notice**
 
+® Registered in the U.S. Patent and Trademark Office
