@@ -8,7 +8,7 @@ Dmytro Baibara (R&D) was born in Ukraine, where he graduated in 2011 with a M.Sc
 {{< /image-text >}}
 
 {{< image-text title="Stefan Beerli" src="stefan-1500px-c.jpg" pos="left" ratio="one-third" >}}
-Dr. Stefan Beerli (Head of Hardware) completed his M.Sc. in Physics and his Ph.D. in Theoretical High Energy Physics from ETH Zurich, Switzerland. He then joined the transceiver company AXSEM (later acquired by OnSemi), where he focused on analog IC design, lab evaluation of transceivers as well as software and firmware development. He joined the IT'IS Foundation and TI Solutions in Zurich, Switzerland, in early 2023 as Senior R&D Engineer and TI Product Head and is responsible for the TI stimulation product line (TIBS-R and accessories) and the support of its users worldwide. 
+Dr. Stefan Beerli (Head of Hardware) completed his M.Sc. in Physics and his Ph.D. in Theoretical High Energy Physics from ETH Zurich, Switzerland. He then joined the transceiver company AXSEM (later acquired by OnSemi), where he focused on analog IC design, lab evaluation of transceivers as well as software and firmware development. He joined TI Solutions in early 2023 as Senior R&D Engineer and TI Product Head and is responsible for the TI stimulation product line (TIBS-R and accessories) and the support of its users worldwide. 
 {{< /image-text >}}
 
 {{< image-text title="Manuel Brönnimann" src="manuel-b-1500px-c.jpg" pos="left" ratio="one-third" >}}
@@ -36,7 +36,7 @@ Dr. Reza Farsi (R&D) holds a bachelor’s degree in Electrical Engineering and a
 {{< /image-text >}}
 
 {{< image-text title="Ana Gil Cañete" src="Ana-Gil-Canete-1500px.jpg" pos="left" ratio="one-third" >}}
-Ana Gil Cañete studied Telecommunication Engineering at the European University of Madrid, Spain, before specializing in Regulatory Affairs and Quality Assurance within the medical device industry. With practical experience in regulatory submissions and product approvals, Ana supports medical technology projects in meeting the necessary requirements for market entry – including CE Mark documentation, liaising with regulatory authorities, and ensuring alignment with relevant standards like ISO 13485. Ana joined TI Solutions in Zurich, Switzerland, as Regulatory Engineer mid-April 2025.
+Ana Gil Cañete studied Telecommunication Engineering at the European University of Madrid, Spain, before specializing in Regulatory Affairs and Quality Assurance within the medical device industry. With practical experience in regulatory submissions and product approvals, Ana supports medical technology projects in meeting the necessary requirements for market entry – including CE Mark documentation, liaising with regulatory authorities, and ensuring alignment with relevant standards like ISO 13485. Ana joined TI Solutions as Regulatory Engineer mid-April 2025.
 {{< /image-text >}}
 
 {{< image-text title="Eric Hainfeld" src="eric-1500px-c.jpg" pos="left" ratio="one-third" >}}
@@ -76,7 +76,7 @@ Melanie Steiner (R&D) is a Software Engineer and Artificial Intelligence/Machine
 {{< /image-text >}}
 
 {{< image-text title="Sajeethan Thuraisamy" src="saji-1500px-c.jpg" pos="left" ratio="one-third" >}}
-Sajeethan Thuraisamy (R&D) began his career at SPEAG in Zurich, Switzerland, as a Polymechanic and Mechanical Engineer in early 2014 and has been working for TI Solutions in Zurich since 2022. He completed an apprenticeship in mechanics with a specialization in Computer Numerical Control Machining in 2011. At both SPEAG and TI Solutions, he is responsible for designing and manufacturing mechanical components, as well as developing the mechanics of new products.
+Sajeethan Thuraisamy (R&D) began his career at SPEAG in Zurich, Switzerland, as a Polymechanic and Mechanical Engineer in early 2014 and has been working for TI Solutions since 2022. He completed an apprenticeship in mechanics with a specialization in Computer Numerical Control Machining in 2011. At both SPEAG and TI Solutions, he is responsible for designing and manufacturing mechanical components, as well as developing the mechanics of new products.
 {{< /image-text >}}
 
 # External Experts
