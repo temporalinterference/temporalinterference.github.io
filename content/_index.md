@@ -24,6 +24,7 @@ News
 {{< /section >}}
 
 {{< card-holder >}}
+{{< card news-20261228-Z43-Newsquarter-Q4 >}}
 {{< card news-20261103-UKRI-MRC-project >}}
 {{< card news-20261008-TIP-V5-4 >}}
 {{< card news-20261006-NIMBUS >}}
