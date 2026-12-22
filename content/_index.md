@@ -28,7 +28,6 @@ News
 {{< card news-20261103-UKRI-MRC-project >}}
 {{< card news-20261008-TIP-V5-4 >}}
 {{< card news-20261006-NIMBUS >}}
-{{< card news-20261001-Z43-Newsquarter-Q3 >}}
 {{< card news-20260929-Poster-Prize-BIC-ISMRM-2026 >}}
 {{< card news-20260728-TIBS-R-V-3-4 >}}
 {{< card news-20260618-Clinic-Ready-GUI >}}
