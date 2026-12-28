@@ -1,7 +1,7 @@
 ---
 title: Z43 Newsquarter No.38 Q4/2026
 ---
-Dec 28, 20
+Dec 28, 2026
 
 The Z43 Newsquarter features the latest developments and activities of Zurich43. This edition covers:
 
